@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="_50dp">50dp</dimen>
+    <dimen name="_400dp">400dp</dimen>
+    <dimen name="_50sp">50sp</dimen>
+    <dimen name="_30sp" />
+    <dimen name="_40sp" />
+    <dimen name="_41sp">40sp</dimen>
+    <dimen name="_35sp">35sp</dimen>
+    <dimen name="_25sp">25sp</dimen>
+    <dimen name="_20dp">20dp</dimen>
+    <dimen name="_0dp">0dp</dimen>
+    <dimen name="_150dp">150dp</dimen>
+    <dimen name="_100dp">100dp</dimen>
+    <dimen name="_25dp">25dp</dimen>
+    <dimen name="_162dp">162dp</dimen>
+    <dimen name="_240dp">240dp</dimen>
+    <dimen name="_450dp">450dp</dimen>
+    <dimen name="_24sp">24sp</dimen>
+    <dimen name="_32dp">32dp</dimen>
+    <dimen name="_16sp">16sp</dimen>
+    <dimen name="_16dp">16dp</dimen>
+    <dimen name="_18sp">18sp</dimen>
+    <dimen name="_40dp">40dp</dimen>
+    <dimen name="_12dp">12dp</dimen>
+    <dimen name="_8dp">8dp</dimen>
+    <dimen name="_550dp">550dp</dimen>
+</resources>

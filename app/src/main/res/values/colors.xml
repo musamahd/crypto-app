@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand boje -->
+    <color name="crypto_bg_dark">#050814</color>
+    <color name="crypto_bg_light">#0B1020</color>
+    <color name="crypto_primary">#00E676</color> <!-- neon zelena -->
+    <color name="crypto_primary_dark">#00C853</color>
+    <color name="crypto_accent">#40C4FF</color> <!-- plava za detalje -->
+
+    <!-- Tekst -->
+    <color name="crypto_text_primary">#FFFFFF</color>
+    <color name="crypto_text_secondary">#B0BEC5</color>
+
+    <!-- Status / promjene cijene -->
+    <color name="crypto_green">#00E676</color>
+    <color name="crypto_red">#FF5252</color>
+
+    <!-- Card / surface -->
+    <color name="crypto_card_bg">#111827</color>
+
+    <color name="crypto_yellow">#FFD93D</color>
+    <color name="crypto_blue">#00A8E8</color>
+    <color name="crypto_gray">#A3A3A3</color>
+
+
+    <color name="crypto_text">#E0E6ED</color>
+
+
+
+</resources>

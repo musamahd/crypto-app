@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    >
+<item
+    android:id="@+id/menuItems"
+    android:title="@string/coins"
+    android:icon="@drawable/coins"
+    />
+
+    <item android:id="@+id/menuFavorites"
+        android:title="@string/favorites"
+        android:icon="@drawable/favourites" />
+    <item
+        android:id="@+id/nav_winners"
+        android:title="@string/winners"
+        android:icon="@drawable/up" />
+
+    <item
+        android:id="@+id/nav_losers"
+        android:title="@string/losers"
+        android:icon="@drawable/down" />
+
+
+    <item android:id="@+id/menuPortfolio"
+        android:title="@string/portfolio"
+        android:icon="@drawable/wallet" />
+
+    <item android:id="@+id/menuSettings"
+        android:title="@string/settings"
+        android:icon="@drawable/setting" />
+
+    <item
+    android:id="@+id/menuAbout"
+    android:title="@string/about_"
+    android:icon="@drawable/about"
+    />
+</menu>

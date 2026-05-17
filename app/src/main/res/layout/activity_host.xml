@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.drawerlayout.widget.DrawerLayout
+        android:id="@+id/drawerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".HostActivity">
+
+        <androidx.fragment.app.FragmentContainerView
+            android:id="@+id/navController"
+            android:name="androidx.navigation.fragment.NavHostFragment"
+            app:navGraph="@navigation/fragments"
+            app:defaultNavHost="true"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <com.google.android.material.navigation.NavigationView
+            android:id="@+id/navView"
+            app:menu="@menu/navigation_menu"
+            android:background="@color/crypto_bg_dark"
+            app:headerLayout="@layout/navigation_header"
+            app:itemTextColor="@drawable/navigation_text_color"
+            android:layout_gravity="start"
+            android:layout_width="@dimen/_162dp"
+            android:layout_height="@dimen/_550dp" />
+
+    </androidx.drawerlayout.widget.DrawerLayout>
+
+</layout>

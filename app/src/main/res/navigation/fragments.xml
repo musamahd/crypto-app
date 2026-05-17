@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@id/menuItems"
+    android:id="@+id/fragments">
+
+    <!-- Coins -->
+    <fragment
+        android:id="@+id/menuItems"
+        android:name="hr.algebra.crypto.fragment.CoinsFragment"
+        android:label="@string/coins"
+        tools:layout="@layout/fragment_coins">
+
+        <action
+            android:id="@+id/action_menuItems_to_coinDetailsFragment"
+            app:destination="@id/coinDetailsFragment" />
+    </fragment>
+
+    <!-- Coin details -->
+    <fragment
+        android:id="@+id/coinDetailsFragment"
+        android:name="hr.algebra.crypto.fragment.CoinDetailsFragment"
+        android:label="Coin Details" />
+
+    <!-- Favorites -->
+    <fragment
+        android:id="@+id/menuFavorites"
+        android:name="hr.algebra.crypto.fragment.FavoritesFragment"
+        android:label="Favorites"
+        tools:layout="@layout/fragment_favorites" />
+
+    <!-- Winners -->
+    <fragment
+        android:id="@+id/nav_winners"
+        android:name="hr.algebra.crypto.fragment.WinnersFragment"
+        android:label="Winners"
+        tools:layout="@layout/fragment_winners" />
+
+    <!-- Losers -->
+    <fragment
+        android:id="@+id/nav_losers"
+        android:name="hr.algebra.crypto.fragment.LosersFragment"
+        android:label="Losers"
+        tools:layout="@layout/fragment_losers" />
+
+    <!-- Portfolio -->
+    <fragment
+        android:id="@+id/menuPortfolio"
+        android:name="hr.algebra.crypto.fragment.PortfolioFragment"
+        android:label="Portfolio"
+        tools:layout="@layout/fragment_portfolio" />
+
+    <!-- Settings -->
+    <fragment
+        android:id="@+id/menuSettings"
+        android:name="hr.algebra.crypto.fragment.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings" />
+
+    <!-- About -->
+    <fragment
+        android:id="@+id/menuAbout"
+        android:name="hr.algebra.crypto.fragment.AboutFragment"
+        android:label="@string/about_"
+        tools:layout="@layout/fragment_about" />
+
+</navigation>
